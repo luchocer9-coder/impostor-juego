@@ -1,0 +1,191 @@
+/* RESET BÁSICO */
+* {
+    box-sizing: border-box;
+  }
+  
+  /* BODY */
+  body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #121212;
+    color: #ffffff;
+  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  
+  /* PANTALLAS */
+  #pantallaCategorias,
+  #pantallaSubcategorias,
+  #pantallaJugadores,
+  #pantallaJuego {
+    text-align: center;
+  }
+  
+  /* TITULOS */
+  h2 {
+    margin-bottom: 20px;
+  }
+  
+  /* BOTONES */
+  button {
+    display: block;
+    width: 220px;
+    margin: 10px auto;
+    padding: 15px;
+    font-size: 18px;
+  
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+  
+    background: #1e88e5;
+    color: white;
+  }
+  
+  button:active {
+    transform: scale(0.95);
+  }
+  
+  /* INPUT */
+  input {
+    padding: 10px;
+    font-size: 18px;
+    width: 100px;
+    text-align: center;
+    border-radius: 8px;
+    border: none;
+  }
+  
+  /* CARTA 3D */
+.card {
+    width: 260px;
+    height: 360px;
+    perspective: 1000px;
+    margin: auto;
+  }
+  
+  .card-inner {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transition: transform 0.6s;
+    transform-style: preserve-3d;
+  }
+  
+  .card.flipped .card-inner {
+    transform: rotateY(180deg);
+  }
+  
+  /* LADOS */
+  .card-front,
+  .card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+  
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  
+    font-size: 22px;
+    padding: 20px;
+    backface-visibility: hidden;
+  }
+  
+  /* FRENTE */
+  .card-front {
+    background: #2c2c2c;
+    color: white;
+  }
+  
+  /* DORSO */
+  .card-back {
+    background: white;
+    color: black;
+    transform: rotateY(180deg);
+  }
+  body {
+    font-family: system-ui, sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: white;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+  }
+  
+  h2 {
+    margin-bottom: 20px;
+  }
+  
+  button {
+    padding: 14px 20px;
+    margin: 8px;
+    font-size: 16px;
+    border-radius: 10px;
+    border: none;
+    background: #1db954;
+    color: white;
+    cursor: pointer;
+  }
+  
+  button:hover {
+    background: #17a74a;
+  }
+  
+  input {
+    padding: 10px;
+    font-size: 18px;
+    width: 80px;
+    text-align: center;
+    border-radius: 8px;
+    border: none;
+  }
+  
+  #pantallaJuego {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  #infoJugador {
+    font-size: 20px;
+    margin-bottom: 20px;
+  }
+  
+  /* CARTA */
+  
+  #card {
+    width: 260px;
+    height: 160px;
+    perspective: 1000px;
+    cursor: pointer;
+  }
+  
+  #cardInner {
+    width: 100%;
+    height: 100%;
+    background: white;
+    color: #111;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    font-weight: bold;
+    transition: transform 0.6s;
+    backface-visibility: hidden;
+  }
+  
+  #card.flipped #cardInner {
+    transform: rotateY(180deg);
+  }
+  
+  #cardText {
+    transform: rotateY(180deg);
+    padding: 20px;
+  }
+  
